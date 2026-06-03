@@ -1,114 +1,150 @@
-*{
- background-color:blanchedalmond;
- background-image: url("https://cdn.pixabay.com/photo/2016/11/29/03/53/abstract-1868728_960_720.jpg");
- background-size: cover;
- background-attachment:fixed;
+html,
+body {
+  margin: 0;
+  min-height: 100%;
 }
-.navbar{
-margin:-60px -8px;
- padding:0;
- height:60px;
- width:100%;
-display:flex;
-justify-content:center;
-align-items:center;
-gap:20px;
-background-color:  #93242480 ;
-flex-shrink: 1;
-position: fixed;
 
-
+body {
+  font-family: Arial, sans-serif;
+  background-color: blanchedalmond;
+  background-image: url("https://cdn.pixabay.com/photo/2016/11/29/03/53/abstract-1868728_960_720.jpg");
+  background-size: cover;
+  background-attachment: fixed;
 }
- .navbar a{
-  color:red;
-  text-decoration:none;
-  font-size:20px;
-  font-weight:bold;
-  background:transparent;
- }
- .navbar a:hover{
-  color:blue;
-  text-decoration:none;
- }
- .content{
-  display:flex;
-  justify-content:center;
-  gap:20px;
-  align-items:center;
-  height:40vh;
-  padding:20px 0 20px 0;
-  margin:60px -8px;
-  background-color:rgba(126, 77, 60, 0.8)
- }
- .content p{
-  background: transparent;
- }
- body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    margin: 0;
-    padding: 0;
+
+.navbar {
+  margin: 0;
+  padding: 0;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background-color: #93242480;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.navbar a {
+  color: red;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: blue;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 40vh;
+  padding: 100px 20px 40px;
+  margin-top: 60px;
+  background-color: rgba(126, 77, 60, 0.8);
+}
+
+.content p {
+  font-size: 24px;
+  color: #152b41;
+  margin: 0.5rem 0 0;
+}
+
+.content h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #054684;
+  margin: 0;
+}
+
+.team.section {
+  padding: 20px 20px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  align-items: stretch;
 }
 
 .card {
-    width: 320px;
-    background: white;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    margin: 30px auto;
-    text-align: center;
-    transition: transform 0.3s ease;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
 }
 
 .card:hover {
-    transform: translateY(-5px);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
 }
 
 .card-image img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
 }
+
 .card-content {
-    padding: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
 }
 
 .card-content h2 {
-    margin: 10px 0 5px;
-    color: #333;
+  margin: 0;
+  color: #333;
 }
 
 .title {
-    color: #054684;
-    font-weight: bold;
-    margin-bottom: 10px;
+  color: #054684;
+  font-weight: bold;
+  margin: 0;
 }
 
 .description {
-    color: #666;
-    font-size: 14px;
-    line-height: 1.6;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
 }
 
 .stats {
-    display: flex;
-    justify-content: space-around;
-    margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  margin-top: auto;
+  gap: 10px;
 }
 
 .stat-box {
-    text-align: center;
+  text-align: center;
 }
 
 .stat-box span {
-    display: block;
-    font-size: 20px;
-    font-weight: bold;
-    color: #054684;
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #054684;
 }
 
 .stat-box p {
-    margin: 5px 0;
-    color: #777;
+  margin: 5px 0 0;
+  color: #777;
 }
